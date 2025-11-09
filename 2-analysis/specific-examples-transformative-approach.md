@@ -4,14 +4,22 @@
 
 **SOURCE ATTRIBUTION:**
 
-This document is based exclusively on information extracted from McKinsey & Company's "State of AI" reports. All data points, quotes, exhibit references, and examples are directly sourced from official McKinsey publications.
-
-No external context, industry examples, or third-party analysis has been added. All statistics, percentages, and findings are as reported by McKinsey in their survey research.
-
 **Primary Sources:**
+- 📊 **McKinsey & Company:** "State of AI" reports (2024-2025)
+  - All data points, quotes, exhibit references, and examples are directly sourced from official McKinsey publications
+  - All statistics, percentages, and findings are as reported by McKinsey in their survey research
+
+**Reports Referenced:**
 - November 2025: "The state of AI in 2025: Agents, innovation, and transformation" (n=1,993 participants, 105 nations)
 - March 2025: "The state of AI: How organizations are rewiring to capture value" (n=1,491 participants, 101 nations)
 - May 2024: "The state of AI in early 2024: Gen AI adoption spikes and starts to generate value" (n=1,363 participants)
+
+**External Analysis:**
+- No external context, industry examples, or third-party analysis has been added
+- All content is pure McKinsey-sourced data
+
+**Framework Note:**
+This repository uses an extensible source attribution framework. When additional research sources are added, they will be clearly marked with their own visual markers (e.g., 📈 Gartner, 🔬 Forrester), and cross-source comparisons will use 🔄 CROSS-SOURCE marker. See `.claude/SOURCES.md` for complete source registry.
 
 ---
 

@@ -4,29 +4,26 @@
 
 **SOURCE ATTRIBUTION:**
 
-This document contains TWO types of content:
+**Primary Sources:**
+- 📊 **McKinsey & Company:** "State of AI" reports (2021-2025)
+  - All data points, definitions, survey methodology descriptions, and findings are directly sourced from official McKinsey publications
+  - All quotes are direct from McKinsey reports
+  - Citations include report names, dates, and page/exhibit references
 
-**1. Information FROM McKinsey Reports** (marked with "From the report" or exhibit/page references):
-- Definitions of "high performers" as stated in McKinsey publications
-- Survey methodology descriptions
-- Actual data and findings from McKinsey's research
-- Direct quotes from McKinsey reports
-
-**2. External Analysis NOT FROM McKinsey** (marked with "🔍 EXTERNAL ANALYSIS"):
-- Financial/accounting methodologies for measuring AI impact
-- Hypothetical examples and case studies
-- Comparative analysis with other business metrics
-- Recommendations and critiques
-- Interpretive commentary
-
-All sections are clearly labeled to distinguish McKinsey's content from external analysis.
-
-**McKinsey Reports Referenced:**
+**Reports Referenced:**
 - November 2025: "The state of AI in 2025: Agents, innovation, and transformation"
 - March 2025: "The state of AI: How organizations are rewiring to capture value"
 - May 2024: "The state of AI in early 2024"
 - August 2023: "The state of AI in 2023: Generative AI's breakout year"
 - December 2021: "The state of AI in 2021"
+
+**External Analysis:**
+- Marked with 🔍 EXTERNAL ANALYSIS
+- Includes: Financial/accounting methodologies for measuring AI impact, hypothetical examples and case studies, comparative analysis with other business metrics, recommendations and critiques, and interpretive commentary
+- No external analysis has been added unless explicitly marked with 🔍 EXTERNAL ANALYSIS
+
+**Framework Note:**
+This repository uses an extensible source attribution framework. Currently, McKinsey is the sole primary source. When additional research sources are added (e.g., 📈 Gartner, 🔬 Forrester, 📉 IDC), they will be clearly listed here with their own visual markers, and cross-source comparisons will be marked with 🔄 CROSS-SOURCE. See `.claude/SOURCES.md` for complete source registry and `.claude/AGENTS.md` for citation guidelines.
 
 ---
 
@@ -36,7 +33,17 @@ All sections are clearly labeled to distinguish McKinsey's content from external
 
 **How does McKinsey measure whether AI contributes 5% to EBIT?**
 
-**Short Answer:** They don't. It's based entirely on what survey respondents SAY they think AI contributes.
+**Short Answer:** They don't measure it. It's based **entirely on self-reported declarations** from survey respondents.
+
+**⚠️ CRITICAL METHODOLOGY NOTE:**
+
+McKinsey's "high performer" classification is based on **what respondents claim**, not on:
+- ❌ Verified financial statements
+- ❌ Independent audits
+- ❌ Actual EBIT attribution analysis
+- ❌ ROI calculations with costs factored in
+
+✅ It IS based on: What survey participants **say they think** their organization's AI contributes to EBIT.
 
 ---
 
@@ -105,9 +112,15 @@ All sections are clearly labeled to distinguish McKinsey's content from external
 
 ### It's Pure Self-Assessment
 
-**NOTE: Survey question examples below are approximations based on typical McKinsey survey methodology. Actual wording from their surveys.**
+**From McKinsey Reports:**
 
-The survey asks respondents (who are at "all levels of the organization") questions like:
+The survey asks respondents (who are at "all levels of the organization") to report what percentage of EBIT they attribute to AI, but the exact question wording is not published.
+
+### 🔍 EXTERNAL ANALYSIS: Approximating Survey Questions
+
+**NOTE: The examples below are approximations. McKinsey does NOT publish the exact wording of their EBIT attribution questions.**
+
+Based on how McKinsey describes their methodology, respondents likely answer questions like:
 
 1. **"What percentage of your organization's EBIT in 2024 is attributable to AI use?"**
    - Options likely: 0%, <5%, 5-10%, 10-20%, >20%, Don't know
@@ -115,7 +128,7 @@ The survey asks respondents (who are at "all levels of the organization") questi
 2. **"How much value has your organization seen from AI use?"**
    - Options likely: No value, Minimal value, Moderate value, Significant value, Don't know
 
-**🔍 EXTERNAL ANALYSIS - The Problems:**
+### 🔍 EXTERNAL ANALYSIS - The Problems:
 
 1. **Respondents may not have visibility** into actual EBIT numbers
 2. **No standard methodology** for attribution across companies
@@ -230,11 +243,19 @@ To properly attribute EBIT impact to AI, you'd need:
 
 ### What McKinsey Actually Does
 
-**Survey Question (Approximate):**
+**From McKinsey Reports:**
+
+McKinsey's reports describe respondents as answering questions about what percentage of EBIT they attribute to AI use, but **the exact survey question wording is never published** in the reports.
+
+### 🔍 EXTERNAL ANALYSIS: Approximating the Survey Questions
+
+**NOTE: The exact survey questions are NOT published in McKinsey's reports. The following is an educated approximation based on how McKinsey describes their methodology.**
+
+**Likely Survey Question Format:**
 
 "What share of your organization's EBIT over the past 12 months is attributable to your use of AI?"
 
-Options:
+Probable Options:
 - 0%
 - <5%
 - 5-10%
@@ -242,7 +263,17 @@ Options:
 - >20%
 - Don't know
 
-**That's it.** No verification. No methodology. No cross-checking.
+**From McKinsey Reports - What We Know:**
+
+McKinsey does publish some survey question wordings. For example, the March 2025 report states:
+
+> "The survey question asked, 'In which business functions has your organization adopted AI (for example, machine learning, computer vision, natural-language processing)?' Eleven business functions were offered as answer choices."
+
+However, **for the EBIT attribution question, only results are published**, such as:
+- "Respondents who said that at least 20 percent of their organizations' EBIT in 2022 was attributable to their use of AI"
+- "17 percent of respondents say 5 percent or more of their organization's EBIT in the past 12 months is attributable to the use of gen AI"
+
+**The Core Issue:** No verification. No methodology guidance given to respondents. No cross-checking against financial statements.
 
 ---
 

@@ -2,20 +2,31 @@
 
 ## Overview
 
-This repository contains analysis of McKinsey & Company's annual "State of AI" reports spanning 2020-2025. The analysis focuses on understanding McKinsey's evolving perspective on AI adoption, identifying key themes, and examining their research methodology.
+This repository contains analysis of industry research on AI adoption and transformation. Currently, the repository focuses on McKinsey & Company's annual "State of AI" reports spanning 2020-2025, with analysis of McKinsey's evolving perspective on AI adoption, key themes, and research methodology.
+
+The repository uses an extensible source attribution framework designed to accommodate multiple research sources (such as Gartner, Forrester, IDC, or other industry analysts) while maintaining clear separation and proper citation of each source.
 
 ---
 
 ## 📋 Source Attribution
 
-**IMPORTANT: All analysis in this repository is based exclusively on McKinsey & Company's published "State of AI" reports.**
+**IMPORTANT: All analysis in this repository uses a rigorous source attribution framework with clear visual markers.**
 
-### What This Means:
+### Current Primary Sources:
 
-- **Data and findings** are directly extracted from McKinsey's official publications
-- **Expert quotes** are from McKinsey partners and associates as published in their reports
-- **Statistics and percentages** are from McKinsey's survey research
-- **Exhibit references** link back to specific pages in McKinsey reports
+- 📊 **McKinsey & Company:** "State of AI" reports (2020-2025)
+  - All data and findings are directly extracted from McKinsey's official publications
+  - Expert quotes are from McKinsey partners and associates as published in their reports
+  - Statistics and percentages are from McKinsey's survey research
+  - Exhibit references link back to specific pages in McKinsey reports
+
+### Extensible Framework:
+
+The repository is designed to accommodate multiple research sources while maintaining clear attribution:
+- Each source uses a unique visual marker (e.g., 📊 McKinsey, 📈 Gartner, 🔬 Forrester, 📉 IDC)
+- Cross-source comparisons use the 🔄 CROSS-SOURCE marker
+- External analysis uses the 🔍 EXTERNAL ANALYSIS marker
+- See `.claude/SOURCES.md` for complete source registry and citation guidelines
 
 ### External Analysis:
 
@@ -36,7 +47,9 @@ External analysis includes:
 ```
 mckinsey_reports/
 ├── .claude/
-│   └── AGENTS.md           # Instructions for AI agents on source attribution
+│   ├── AGENTS.md           # Instructions for AI agents on source attribution
+│   ├── SOURCES.md          # Registry of all research sources with metadata
+│   └── ADD-NEW-SOURCE.md   # Template for adding new research sources
 ├── 1-reports/               # Source materials
 │   ├── *.pdf               # Original McKinsey reports (2020-2025)
 │   └── txts/               # Text extractions of all reports
@@ -48,7 +61,7 @@ mckinsey_reports/
 └── readme.md               # This file
 ```
 
-**Note for AI Agents:** See [.claude/AGENTS.md](.claude/AGENTS.md) for strict requirements on source attribution when working with this repository.
+**Note for AI Agents:** See [.claude/AGENTS.md](.claude/AGENTS.md) for strict requirements on source attribution and [.claude/SOURCES.md](.claude/SOURCES.md) for complete source registry when working with this repository.
 
 ---
 
@@ -263,27 +276,40 @@ All analysis documents were updated on 2025-11-10 to include:
 
 ### Key Requirements:
 
-1. **Always cite source:** "According to McKinsey's [report name]..." not "Studies show..."
-2. **Mark external analysis:** Use 🔍 EXTERNAL ANALYSIS marker for any non-McKinsey content
-3. **Separate McKinsey data from interpretation:** Never mix report data with your analysis in same paragraph
-4. **Use verification checklist:** Before responding, verify data source and mark analysis appropriately
+1. **Always cite source with marker:** "📊 McKinsey's [report name]..." not "Studies show..."
+2. **Mark external analysis:** Use 🔍 EXTERNAL ANALYSIS marker for any non-source content
+3. **Separate source data from interpretation:** Never mix report data with your analysis in same paragraph
+4. **Use visual markers:** Each source has its own emoji (📊 McKinsey, 📈 Gartner, 🔬 Forrester, etc.)
+5. **Mark cross-source analysis:** Use 🔄 CROSS-SOURCE when comparing multiple sources
+6. **Use verification checklist:** Before responding, verify data source and mark analysis appropriately
 
 ### Correct Response Pattern:
 ```markdown
-**From McKinsey's Reports:**
+**📊 From McKinsey's Reports:**
 [Direct data with citations]
 
 **🔍 EXTERNAL ANALYSIS - Interpretation:**
 [Your analysis, clearly marked]
 ```
 
+### For Multi-Source Comparisons:
+```markdown
+**🔄 CROSS-SOURCE: [Topic] Across Sources**
+
+**📊 McKinsey:** [Finding with citation]
+**📈 Gartner:** [Finding with citation]
+
+**Methodological Note:** [Explain differences]
+```
+
 ### Prohibitions:
-- ❌ Never present external analysis as McKinsey content
+- ❌ Never present external analysis as source content
 - ❌ Never add industry context without marking it external
 - ❌ Never create hypotheticals without clear labeling
 - ❌ Never mix methodologies without distinction
+- ❌ Never omit source markers in citations
 
-**See [.claude/AGENTS.md](.claude/AGENTS.md) for complete guidelines and examples.**
+**See [.claude/AGENTS.md](.claude/AGENTS.md) for complete guidelines and [.claude/SOURCES.md](.claude/SOURCES.md) for source registry.**
 
 ---
 

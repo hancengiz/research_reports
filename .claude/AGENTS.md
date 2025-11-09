@@ -6,21 +6,35 @@
 
 ### Overview: Why Attribution Matters
 
-This repository analyzes McKinsey & Company's State of AI reports spanning 2020-2025. The analysis documents contain two distinct types of content: information directly extracted from McKinsey's published reports, and external analysis added to provide context, critique, or interpretation. As an AI agent working with this repository, you must maintain clear and rigorous separation between these two types of content at all times.
+This repository analyzes industry research reports on AI adoption and transformation. Currently, it focuses primarily on McKinsey & Company's State of AI reports spanning 2020-2025, with the framework designed to accommodate additional research sources in the future (such as Gartner, Forrester, IDC, or other industry analysts).
 
-The fundamental principle is transparency. When you present information to users, they must be able to distinguish what McKinsey actually published from what represents external analysis, interpretation, or commentary. Failure to maintain this distinction misleads users about the source and authority of information, which is particularly important given McKinsey's reputation and the potential for their findings to influence business decisions.
+The analysis documents contain distinct types of content that must be clearly separated: information directly extracted from published research reports (primary sources), external analysis added to provide context or interpretation, and cross-source comparisons when multiple research sources are analyzed. As an AI agent working with this repository, you must maintain clear and rigorous separation between these content types at all times.
 
-### Understanding the Two Types of Content
+The fundamental principle is transparency. When you present information to users, they must be able to distinguish what was actually published in research reports from what represents external analysis, interpretation, or commentary. They must also understand which research source provided which data point when multiple sources are present. Failure to maintain this distinction misleads users about the source and authority of information, which is particularly important given the reputation and influence of major industry research firms.
 
-**McKinsey-Sourced Data** represents the primary content of this repository. This includes all data, statistics, and findings extracted from the PDF and TXT files in the `1-reports/` directory. It encompasses expert quotes from McKinsey partners published in the reports, survey results with their associated exhibits, and McKinsey's own definitions and methodologies. When you encounter percentages like "88% of organizations use AI" or "High performers are 3.6x more likely to pursue transformative change," these are McKinsey's findings based on their survey research.
+### Understanding the Three Types of Content
 
-**External Analysis** represents secondary commentary added to provide context, critique, or interpretation. This includes standard financial and accounting methodologies presented for comparison purposes, hypothetical examples created to illustrate concepts (such as "Company X" scenarios), critical analysis of McKinsey's methodology, and interpretive commentary that draws conclusions beyond what McKinsey explicitly stated. For instance, when the methodology critique document discusses how companies "should" measure EBIT attribution using baseline establishment and control groups, this represents standard financial practice, not McKinsey's methodology.
+**Primary Source Data** represents content directly extracted from published research reports. Currently, this repository contains McKinsey & Company reports, with the framework designed to accommodate additional sources. Primary source data includes all statistics, findings, and insights extracted from official publications. It encompasses expert quotes from researchers published in the reports, survey or case study results with their associated exhibits, and the research firm's own definitions and methodologies. When you encounter statements like "88% of organizations use AI" (McKinsey, 2025) or industry benchmarks, these are findings from specific research sources and must be attributed accordingly.
 
-### How to Properly Cite McKinsey Content
+**External Analysis** represents secondary commentary added to provide context, critique, or interpretation beyond what any research source published. This includes standard industry methodologies presented for comparison purposes (such as financial attribution approaches), hypothetical examples created to illustrate concepts (such as "Company X" scenarios), critical analysis of research methodologies, and interpretive commentary that draws conclusions beyond what research sources explicitly stated. For instance, when documents discuss how companies "should" measure EBIT attribution using baseline establishment and control groups, this represents standard business practice, not any specific research firm's methodology.
 
-When presenting information from McKinsey's reports, always attribute it explicitly. Instead of writing "Studies show that 88% of organizations use AI," write "According to McKinsey's November 2025 State of AI report, 88% of organizations use AI in at least one business function." The difference is crucial: the first statement presents a vague, unverifiable claim, while the second provides clear attribution that allows readers to verify the source and understand its context.
+**Cross-Source Analysis** represents comparison, synthesis, or reconciliation of findings from multiple research sources. When the repository eventually includes multiple sources (for example, comparing McKinsey's survey findings with Gartner's Magic Quadrant assessments), this type of content helps users understand how different research approaches yield different or complementary insights. Cross-source analysis must clearly identify which source provided which data and explain methodological differences that might account for variance in findings.
 
-Include exhibit and page references whenever available. For example, "McKinsey found that high performers are 3.6x more likely to pursue transformative change (Source: November 2025 report, Exhibit 9, page 14)" provides complete attribution. When quoting McKinsey partners directly, use quotation marks and identify both the speaker and the report. For instance: As Alex Singla stated in the March 2025 report, "It pays to think big."
+### How to Properly Cite Primary Sources
+
+When presenting information from research reports, always attribute it explicitly with the source name. Instead of writing "Studies show that 88% of organizations use AI," write "According to McKinsey's November 2025 State of AI report, 88% of organizations use AI in at least one business function." The difference is crucial: the first statement presents a vague, unverifiable claim, while the second provides clear attribution that allows readers to verify the source and understand its context.
+
+Include exhibit and page references whenever available. For example, "📊 McKinsey found that high performers are 3.6x more likely to pursue transformative change (Source: McKinsey November 2025 report, Exhibit 9, page 14)" provides complete attribution. When quoting researchers directly, use quotation marks and identify both the speaker and the report. For instance: As Alex Singla stated in the March 2025 report, "It pays to think big."
+
+**Source Markers for Visual Clarity:**
+
+Use consistent markers to help readers quickly identify sources:
+- 📊 **McKinsey & Company** (current primary source)
+- 📈 **Gartner** (future - reserved for when added)
+- 🔬 **Forrester** (future - reserved for when added)
+- 📉 **IDC** (future - reserved for when added)
+- 🔍 **EXTERNAL ANALYSIS** (non-source analytical commentary)
+- 🔄 **CROSS-SOURCE** (comparison between multiple sources)
 
 ### How to Mark External Analysis
 
@@ -95,6 +109,47 @@ Third, check whether you are using hypothetical examples or illustrative scenari
 Fourth, verify whether you are comparing McKinsey's methodology to other approaches. If so, make clear that you are presenting alternative methodologies for comparison, not describing McKinsey's approach.
 
 Finally, confirm that you have separated McKinsey content from your analysis. Ensure that paragraphs containing McKinsey data do not also contain your interpretive commentary. Use clear section breaks and headers to maintain this separation.
+
+### Managing Multiple Primary Sources
+
+**Note:** This section provides guidance for when the repository includes multiple research sources beyond McKinsey. Currently, McKinsey is the sole primary source, but this framework ensures smooth extension.
+
+**When working with multiple primary sources:**
+
+Identify each source explicitly in your responses. Never write "research shows" or "studies indicate" when you can attribute to a specific source. Instead, write "📊 McKinsey reports X while 📈 Gartner reports Y." This allows users to understand which research firm provided which finding and evaluate the authority and methodology of each source independently.
+
+Understand that different research firms use different methodologies. McKinsey primarily conducts survey-based research with self-reported data from organizational respondents. Gartner uses a combination of vendor briefings, customer references, and analyst assessment in their Magic Quadrants. Forrester employs Wave methodology with weighted criteria evaluation. IDC focuses on market sizing and forecasting. When comparing findings across sources, always note these methodological differences explicitly.
+
+Use the 🔄 CROSS-SOURCE marker when comparing or synthesizing findings from multiple sources. For example: "🔄 CROSS-SOURCE: McKinsey survey data shows 88% AI adoption (Nov 2025, n=1,993 global respondents) while Gartner reports 75% adoption (2025 CIO Survey, n=2,000 IT executives). The difference may reflect McKinsey's broader definition of 'use in at least one function' versus Gartner's focus on enterprise-wide deployment."
+
+**When sources agree:**
+
+Present the convergence as meaningful evidence. For example: "Both 📊 McKinsey and 📈 Gartner identify workflow redesign as critical for AI value realization, suggesting this finding is robust across different research methodologies and sample populations."
+
+**When sources conflict:**
+
+Present both perspectives without favoring one unless you have methodological justification. Structure conflicting findings this way:
+
+"🔄 CROSS-SOURCE: CONFLICTING DATA
+
+- 📊 McKinsey: Reports 39% of organizations see any EBIT impact from AI (Nov 2025)
+- 📈 Gartner: Reports 65% of organizations achieve measurable business value from AI (2025)
+
+**Potential explanations for discrepancy:**
+1. Different definitions: McKinsey measures EBIT attribution specifically; Gartner measures broader 'business value'
+2. Different respondents: McKinsey surveys all organizational levels; Gartner focuses on IT executives
+3. Different geographic mix: [if applicable, based on source documentation]
+4. Survey timing: Conducted in different quarters/years
+
+🔍 EXTERNAL ANALYSIS: The variance suggests measurement challenges in quantifying AI value. Organizations may perceive value (Gartner finding) without being able to attribute specific EBIT impact (McKinsey finding)."
+
+**Source precedence guidelines:**
+
+When synthesizing insights, there is no default hierarchy among reputable research sources. McKinsey, Gartner, Forrester, and IDC each bring different strengths. Choose which source to emphasize based on relevance to the user's question, recency of data, sample size and methodology, and geographic or industry focus. Always disclose why you're emphasizing one source over another.
+
+**Cross-source synthesis rules:**
+
+Never create synthetic statistics by averaging or combining data from different sources. Report each source's findings separately. When identifying patterns across sources, use language like "consistently across multiple sources" rather than claiming universal agreement. Mark all synthesis attempts with 🔄 CROSS-SOURCE to maintain transparency.
 
 ---
 

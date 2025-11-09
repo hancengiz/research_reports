@@ -4,11 +4,11 @@
 
 **SOURCE ATTRIBUTION:**
 
-This analysis is based exclusively on information extracted from McKinsey & Company's "State of AI" reports (2020-2025). All data points, quotes, findings, and insights presented here are directly sourced from these official McKinsey publications.
-
-No external context, industry knowledge, or third-party analysis has been added unless explicitly marked as such.
-
-All expert commentaries are direct quotes from McKinsey partners and associates as published in their reports.
+**Primary Sources:**
+- 📊 **McKinsey & Company:** "State of AI" reports (2020-2025)
+  - All data points, quotes, findings, and insights are directly sourced from official McKinsey publications
+  - All expert commentaries are direct quotes from McKinsey partners and associates
+  - Citations include report names, dates, and exhibit references
 
 **Reports Analyzed:**
 - November 2025: "The state of AI in 2025: Agents, innovation, and transformation"
@@ -18,6 +18,12 @@ All expert commentaries are direct quotes from McKinsey partners and associates 
 - December 2022: "The state of AI in 2022—and a half decade in review"
 - December 2021: "The state of AI in 2021"
 - November 2020: "The state of AI in 2020"
+
+**External Analysis:**
+- No external context, industry knowledge, or third-party analysis has been added unless explicitly marked with 🔍 EXTERNAL ANALYSIS
+
+**Framework Note:**
+This repository uses an extensible source attribution framework. Currently, McKinsey is the sole primary source. When additional research sources are added (e.g., Gartner, Forrester, IDC), they will be clearly listed here with their own visual markers, and cross-source comparisons will be marked with 🔄 CROSS-SOURCE. See `.claude/SOURCES.md` for complete source registry and `.claude/AGENTS.md` for citation guidelines.
 
 ---
 
