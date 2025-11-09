@@ -1,0 +1,704 @@
+
+
+The state of AI in 2021
+As business's adoption of AI continues to grow, the companies reaping
+the biggest bottom-line benefits are differentiating themselves through
+their use of more sophisticated tools and practices.
+December 2021
+© Getty Images
+
+The results of our latest McKinsey Global Survey on AI indicate that AI adoption¹ continues to grow and that the
+benefits remain significant—though in the COVID-19 pandemic's first year, they were felt more strongly on the cost-
+savings front than the top line. As AI's use in business becomes more common, the tools and best practices to make
+the most out of AI have also become more sophisticated.
+We looked at the practices of the companies seeing the biggest earnings boost from AI and found that they are
+not only following more of both the core and advanced practices, including machine-learning operations (MLOps),
+that underpin success but also spending more efficiently on AI and taking more advantage of cloud technologies.
+Additionally, they are more likely than other organizations to engage in a range of activities to mitigate their AI-related
+risks—an area that continues to be a shortcoming for many companies' AI efforts.
+AI adoption and impact
+Findings from the 2021 survey indicate that AI adoption is continuing its steady rise: 56 percent of all respondents
+report adoption in at least one function, up from 50 percent in 2020. The newest results suggest that AI adoption
+since last year has increased most at companies headquartered in emerging economies, which includes China, the
+Middle East and North Africa: 57 percent of respondents report adoption, up from 45 percent in 2020. And across
+regions, the adoption rate is highest at Indian companies, followed closely by those in Asia–Pacific.
+As we saw in the past two surveys, the business functions where AI adoption is most common are service operations,
+product and service development, and marketing and sales, though the most popular use cases span a range
+of functions. The top three use cases are service-operations optimization, AI-based enhancement of products,
+and contact-center automation, with the biggest percentage-point increase in the use of AI being in companies'
+marketing-budget allocation and spending effectiveness (Exhibit 1).
+The results also suggest that AI's impact on the bottom line is growing. The share of respondents reporting at least
+5 percent of earnings before interest and taxes (EBIT) that's attributable to AI has increased year over year to 27
+percent, up from 22 percent in the previous survey.
+About the research
+The online survey was in the field from May 18 to June 29, 2021, and garnered responses from 1,843
+participants representing the full range of regions, industries, company sizes, functional specialties, and
+tenures. Of those respondents, 1,013 said their organizations had adopted AI in at least one function and were
+asked questions about their organizations' AI use. To adjust for differences in response rates, the data are
+weighted by the contribution of each respondent's nation to global GDP.
+1
+ We define "adoption" as the use of AI capabilities (for example, machine learning, computer vision, natural-language processing) in at least one business function.
+2The state of AI in 2021
+
+Use cases by functionTop use cases
+¹ Out of 39 use cases. Question was asked only of respondents who said their organizations have adopted AI in at least 1 business function.
+Most commonly adopted AI use cases,¹ by function, % of respondents
+17
+14
+16
+16
+18
+17
+22
+20
+27
+22
+Service operations
+Product and/or service development
+Marketing and sales
+Risk
+Creation of new AI-based products
+Customer segmentation
+Risk modeling and analytics
+Fraud and debt analytics
+Predictive service and intervention
+Customer-service analytics
+Contact-center automation
+Product-feature optimization
+Service-operations optimization
+New AI-based enhancements of products
+Top use cases
+The most popular AI use cases span a range of functional activities.
+Exhibit 1
+Use cases by functionTop use cases
+¹ Question was asked only of respondents who said their organizations have adopted AI in a given function.
+² Eg, eld services, customer care, back oce.
+Most commonly adopted AI use cases within each business function,¹ % of respondents
+Capital allocation7
+Treasury management
+6
+Strategy and corporate nance
+Risk modeling and analytics
+16
+Fraud and debt analytics
+14
+Risk
+Customer-service analytics
+17
+Customer segmentation
+16
+Marketing and sales
+Service-operations optimization27
+Contact-center automation
+22
+Service operations²
+Predictive maintenance
+12
+Yield, energy, and/or
+throughput optimization
+11
+Manufacturing
+Logistics-network optimization11
+Sales and demand forecasting11
+Supply-chain management
+New AI-based enhancements
+of products
+22
+Product-feature optimization
+20
+Product and/or service development
+Optimization of talent management8
+Performance management8
+Human resources
+Use cases by function
+The most popular AI use cases span a range of functional activities.
+3The state of AI in 2021
+
+Exhibit 2
+Revenue increaseCost decrease
+¹Question was asked only of respondents who said their organizations have adopted AI in a given function. Respondents who said "no change," "cost increase," "not applicable," or "don't know" are not shown.
+372723
+512412
+402620
+273521
+412017
+362715
+232422
+302810
+332818
+87
+87
+86
+83
+78
+78
+69
+68
+79
+30177
+81628
+11833
+7925
+121816
+6644
+7712
+12320
+81125
+52
+54
+52
+41
+46
+56
+26
+35
+44
+Cost decrease from AI adoption by function, % of respondents¹Decrease by <10%Decrease by 1019%Decrease  ≥20%
+Cost decrease
+Fiscal year 2020Fiscal year 2019
+Service operations
+Manufacturing
+Human resources
+Marketing and sales
+Risk
+Supply-chain management
+Product and/or service development
+Strategy and corporate nance
+Average across all activities
+Across functions, respondents report higher levels of cost decreases from AI adoption in the pandemic's
+rst year, while revenue increases held steady.
+And while AI's revenue benefits have held steady or even decreased since the previous survey—especially for supply-
+chain management, where AI was unlikely to compensate for the pandemic era's global supply-chain challenges—the
+opposite is true of costs (Exhibit 2). Respondents report significantly greater cost savings from AI than they did
+previously in every function, with the biggest year-over-year changes in the shares reporting cost takeout from using
+AI in product and service development, marketing and sales, and strategy and corporate finance.
+Revenue increaseCost decrease
+¹Question was asked only of respondents who said their organizations have adopted AI in a given function. Respondents who said "no change," "revenue decrease," "not applicable," or "don't know" are not shown.
+101538
+151634
+15
+11
+13
+12
+15
+2
+13
+18
+25
+25
+15
+25
+32
+21
+30
+38
+26
+27
+30
+33
+33
+63
+65
+63
+74
+64
+54
+70
+67
+67
+101843
+131925
+10
+10
+19
+8
+16
+13
+10
+11
+26
+16
+26
+19
+24
+20
+35
+43
+33
+38
+30
+36
+36
+71
+57
+56
+79
+68
+72
+65
+73
+66
+Increase by >10%Increase by 610%Increase by ≤ 5%Revenue increase from AI adoption by function, % of respondents¹
+Revenue increase
+Fiscal year 2020Fiscal year 2019
+Service operations
+Manufacturing
+Human resources
+Marketing and sales
+Risk
+Supply-chain management
+Product and/or service development
+Strategy and corporate nance
+Average across all activities
+Across functions, respondents report higher levels of cost decreases from AI adoption in the pandemic's
+rst year, while revenue increases held steady.
+4The state of AI in 2021
+
+Finally, respondents say AI's prospects remain strong. Nearly two-thirds say their companies' investments in AI will
+continue to increase over the next three years, similar to the results from the 2020 survey.
+The differentiators of AI outperformance
+We sought to understand more about the factors and practices that differentiate the best AI programs from all others:
+specifically, at the organizations at which respondents attribute at least 20 percent of EBIT to their use of AI—our "AI
+high performers." With adoption becoming ever more commonplace, we asked new questions about more advanced
+AI practices, particularly those involved in MLOps, a best-practice approach to building and deploying machine-
+learning-based AI that has emerged over the past few years.
+While organizations seeing lower returns from AI are increasingly engaging in core AI practices, AI high performers
+are still more likely to engage in most of the core practices. High performers also engage in most of the advanced AI
+practices more often than others do (Exhibit 3).
+¹Practices shown here are representative of those with the highest deltas between AI high performers and other respondents. Not all practices are shown.
+²
+Respondents who said that at least 20 percent of their organizations' earnings before interest and taxes (EBIT) in 2020 was attributable to their use of AI.
+AI high performers²
+All other respondents
+User enablementAdvanced models, tools, and technologyAdvanced dataCore
+Have well-dened capability-building programs to develop technology
+personnel's AI skills
+AI-development teams follow standard protocols for building and
+delivering AI tools
+Have a clear framework for AI governance that covers the model-
+development process
+Have protocols in place to ensure good data quality
+Have well-dened processes for data governance
+Track the performance of AI models to ensure that process outcomes
+and/or models improve over time
+Test the performance of our AI models internally before deployment
+Use design thinking when developing AI tools
+60
+57
+46
+45
+40
+38
+36
+36
+46
+43
+35
+37
+42
+20
+33
+20
+Core
+Organizations seeing the highest returns from AI are more likely to follow
+both core and more advanced best practices.
+Share of respondents reporting their organizations engage in each practice,¹ % of respondents
+Exhibit 3
+5The state of AI in 2021
+
+¹Practices shown here are representative of those with the highest deltas between AI high performers and other respondents. Not all practices are shown.
+²Respondents who said that at least 20 percent of their organizations' earnings before interest and taxes (EBIT) in 2020 was attributable to their use of AI.
+AI high performers²
+All other respondents
+User enablementAdvanced models, tools, and technologyAdvanced dataCore
+Generate synthetic data to train AI models when
+we lack su
+cient natural data sets
+Have well-dened processses for data governance
+Have scalable internal processes for labeling AI training data
+Rapidly integrate internal structured data to use in our AI initiatives
+Have a data dictionary that is accessible across the enterprise
+53
+51
+48
+45
+27
+29
+32
+22
+37
+27
+Advanced data
+Organizations seeing the highest returns from AI are more likely to follow
+both core and more advanced best practices.
+Share of respondents reporting their organizations engage in each practice,¹ % of respondents
+Exhibit 3  cont.
+¹Practices shown here are representative of those with the highest deltas between AI high performers and other respondents. Not all practices are shown.
+²
+Respondents who said that at least 20 percent of their organizations' earnings before interest and taxes (EBIT) in 2020 was attributable to their use of AI.
+AI high performers²
+All other respondents
+User enablementAdvanced models, tools, and technologyAdvanced dataCore
+Use a standardized end-to-end platform for AI-related data science, data
+engineering, and application development
+Use external third-party services to test, validate, verify, and monitor the
+performance of our AI models
+Design AI models with a focus on ensuring they are reusable
+Refresh our AI/ML tech stack at least annually to take advantage of the
+latest technological advances
+Have techniques and processes in place to ensure that our models
+are explainable
+Regularly refresh our AI models, based on clearly dened criteria for
+when and why to do so
+Take a full life-cycle approach to developing and deploying AI models
+57
+49
+45
+45
+43
+35
+32
+26
+23
+31
+16
+27
+28
+21
+Advanced models, tools, and technology
+Organizations seeing the highest returns from AI are more likely to follow
+both core and more advanced best practices.
+Share of respondents reporting their organizations engage in each practice,¹ % of respondents
+6The state of AI in 2021
+
+¹Practices shown here are representative of those with the highest deltas between AI high performers and other respondents. Not all practices are shown.
+²
+Respondents who said that at least 20 percent of their organizations' earnings before interest and taxes (EBIT) in 2020 was attributable to their use of AI.
+AI high performers²
+All other respondents
+User enablementAdvanced models, tools, and technologyAdvanced dataCore
+A dedicated training center develops nontechnical personnel's AI skills
+through hands-on learning
+There are designated channels of communications  and touchpoints
+between AI users and the organization's data science team
+Users are taught how to use the model
+Users are consulted throughout the design, development, training, and
+deployment phases
+Users are taught the basics of how the models work
+57
+50
+46
+39
+34
+35
+50
+45
+20
+14
+User enablement
+Organizations seeing the highest returns from AI are more likely to follow
+both core and more advanced best practices.
+Share of respondents reporting their organizations engage in each practice,¹ % of respondents
+Exhibit 3 cont.
+There's evidence that engaging in such practices is helping high performers industrialize and professionalize their
+AI work, which leads to better results and greater efficiency and predictability in their AI spending. Three-quarters
+of AI high performers say the cost to produce AI models has been on par with or even less than they expected,
+whereas half of all other respondents say their companies' AI project costs were higher than expected (Exhibit 4).
+Going forward, the AI high performers' work could push them farther ahead of the pack, since both groups plan to
+increase their spending on AI by roughly the same amount.
+The survey results also suggest that AI high performers could be gaining some of their efficiency by using the cloud.
+Most companies—whether they are high performers or not—tend to use a mix of cloud and on-premises platforms
+for AI similar to what they use for overall IT workloads. But the high performers use cloud infrastructure much more
+than their peers do: 64 percent of their AI workloads run on public or hybrid cloud, compared with 44 percent at
+other companies. This group is also accessing a wider range of AI capabilities and techniques on a public cloud. For
+example, they are twice as likely as the rest to say they tap the cloud for natural-language-speech understanding
+and facial-recognition capabilities.
+7The state of AI in 2021
+
+¹Figures may not sum to 100%, because of rounding.
+²
+Respondents who said that at least 20 percent of their organizations' earnings before interest and taxes (EBIT) in 2020 was attributable to their use of AI.
+2
+8
+20
+8
+55
+34
+23
+51
+AI high performers²
+All other respondents
+More than
+expected
+About the
+same
+Less than
+expected
+Don't
+know
+Compared with their peers, the high performers' AI spending is more ecient and predictable.
+Typical costs for AI model production, compared with expected,¹ % of respondents
+Exhibit 4
+Managing AI risks
+No matter a company's AI performance, risk management remains an area where many have room to improve—
+which we have seen in previous survey results. Cybersecurity remains the most recognized risk among respondents,
+yet a smaller share says so than did in 2020, despite the rising threat of cyberincidents seen throughout the COVID-
+19 pandemic. On a positive note, respondents report increasing focus on equity and fairness as a relevant risk and
+one that their companies are mitigating.
+Across regions, survey respondents report some notable changes since the previous survey and very different
+opinions on cybersecurity risks (Exhibit 5). In developed economies, their views on the biggest risks have held
+relatively steady since 2020, though 57 percent (versus 63 percent last year) cite cybersecurity as a relevant AI risk.
+In emerging economies, respondents report a more dramatic decline in the relevance and mitigation of several of
+the top risks. Yet, they also report personal and individual privacy as a relevant AI risk more often.
+When asked why companies aren't mitigating all relevant risks, respondents most often say it's because they lack
+capacity to address the full range of risks they face and have had to prioritize. Notably, the second-most common
+response from those seeing lower returns from AI adoption is that they are unclear on the extent of their exposure
+to AI risks (29 percent versus only 17 percent of AI high performers). And by geography, respondents in emerging
+economies are more likely than others to report that they are waiting until clearer regulations for risk mitigation are
+in place, and that they know from formal assessments that mitigation is more costly than the consequences of a
+risk-related incident.
+8The state of AI in 2021
+
+¹  "Emerging economies" includes respondents in ASEAN, China, India, Latin America, Middle East, North Africa, South Asia, and sub-Saharan Africa, and "developed economies" includes respondents in
+   developed Asia, Europe, and North America. Question was asked only of respondents who said their organizations have adopted AI in at least 1 business function; those who answered "don't know" are
+    not shown.
+²  That is, the ability to explain how AI models come to their decisions.
+AI risks that organizations consider relevant, % of respondents by oce headquarters¹
+Relevant risksMitigated risks
+Cybersecurity
+Regulatory compliance
+Explainability²
+Personal/individual privacy
+Organizational reputation
+Equity and fairness
+Workforce/labor displacement
+Physical safety
+National security
+Political stability
+20212020
+The management of AI risks remains an area for significant improvement, as respondents
+report a waning focus on cyber—especially in emerging economies.
+In emerging economies
+In developed economies
+59
+37
+31
+33
+32
+35
+19
+19
+12
+11
+63
+51
+43
+41
+26
+24
+22
+29
+16
+8
+47
+40
+34
+45
+24
+30
+30
+31
+18
+18
+16
+57
+50
+44
+41
+37
+24
+22
+12
+7
+Exhibit 5
+¹  "Emerging economies" includes respondents in Association of Southeast Asian Nations, China, India, Latin America, Middle East, North Africa, South Asia, and sub-Saharan Africa, and "developed
+   economies" includes respondents in developed Asia, Europe, and North America. Question was asked only of respondents who said their organizations have adopted AI in ≥1 business function. Those
+   who answered "don't know" are not shown.
+²  That is, the ability to explain how AI models come to their decisions.
+AI risks that organizations are working to mitigate, % of respondents by office headquarters¹
+Relevant risksMitigated risks
+20212020
+The management of AI risks remains an area for significant improvement, as respondents
+report a waning focus on cyber—especially in emerging economies.
+In emerging economies
+In developed economies
+Cybersecurity
+Regulatory compliance
+Explainability²
+Personal/individual privacy
+Organizational reputation
+Equity and fairness
+Workforce/labor displacement
+Physical safety
+National security
+Political stability
+28
+19
+24
+17
+10
+14
+6
+5
+4
+51
+50
+41
+27
+32
+23
+15
+20
+15
+13
+11
+29
+28
+20
+30
+17
+14
+19
+14
+36
+24
+15
+16
+8
+8
+50
+39
+24
+21
+4
+3
+9The state of AI in 2021
+
+¹Practices shown here are representative of those with the highest deltas between AI high performers and other respondents. Not all practices are shown.
+²
+Respondents who said that at least 20 percent of their organizations' earnings before interest and taxes (EBIT) in 2020 was attributable to their use of AI.
+AI high performers²
+All other respondents
+Training and testing dataModel documentationMeasuring model bias and accuracy
+Data professionals actively check for skewed or biased data during
+data ingestion
+Scan training and testing data to detect the underrepresentation of
+protected characteristics and/or attributes
+Increase the representation of protected characteristics and/or attributes
+in our training and testing data as needed
+Data professionals actively check for skewed or biased data at several
+stages of model development
+Legal and risk professionals work with data-science teams to help them
+understand de
+nitions of bias & protected classes
+Have a dedicated governance committee that includes risk
+and legal professionals
+47
+47
+43
+36
+24
+23
+33
+27
+23
+24
+26
+17
+Training and testing data
+Organizations seeing the highest returns from AI engage in risk-mitigation
+practices more often than others.
+Share of respondents reporting their organizations engage in each practice,¹ % of respondents
+Exhibit 6
+Additional survey results suggest a way forward for companies that continue to struggle with risk management in
+AI. We asked about a range of risk-mitigation practices related to model documentation, data validation, and checks
+on bias. And in most cases, AI high performers are more likely than other organizations to engage in these practices
+(Exhibit 6).
+¹Practices shown here are representative of those with the highest deltas between AI high performers and other respondents. Not all practices are shown.
+²
+Respondents who said that at least 20 percent of their organizations' earnings before interest and taxes (EBIT) in 2020 was attributable to their use of AI.
+AI high performers²
+All other respondents
+Training and testing dataModel documentationMeasuring model bias and accuracy
+Regularly monitor for data drift and/or concept drift
+Retrain our models when issues are detected
+Have a human-in-the-loop verication phase of model deployment that
+expressly tests and controls for model bias
+Model users are taught how to monitor for issues
+Test for dierent outcomes based on a change to protected
+characteristics
+Have mechanisms in place to monitor for model bias specically
+Refresh our models based on clearly dened criteria for how frequently
+they need to be updated
+43
+42
+39
+39
+36
+36
+31
+27
+25
+30
+21
+21
+20
+19
+Measuring model bias and accuracy
+Organizations seeing the highest returns from AI engage in risk-mitigation
+practices more often than others.
+Share of respondents reporting their organizations engage in each practice,¹ % of respondents
+10The state of AI in 2021
+
+Exhibit 6 cont.
+¹Practices shown here are representative of those with the highest deltas between AI high performers and other respondents. Not all practices are shown.
+²
+Respondents who said that at least 20 percent of their organizations' earnings before interest and taxes (EBIT) in 2020 was attributable to their use of AI.
+AI high performers²
+All other respondents
+Training and testing dataModel documentationMeasuring model bias and accuracy
+Document model architecture
+Document model performance on an ongoing basis
+Record information about both the training data set and the model-
+training process
+Document data ows
+Document known issues and/or trade-os with the model
+Documentation enables a clear understanding of the relative weight that
+our data's inputs have on the model's output
+Document the risk-mitigation strategies applied to both the model and its
+underlying data
+59
+53
+52
+52
+43
+30
+17
+43
+43
+34
+42
+30
+28
+11
+Model documentation
+Organizations seeing the highest returns from AI engage in risk-mitigation
+practices more often than others.
+Share of respondents reporting their organizations engage in each practice,¹ % of respondents
+The survey content and analysis were developed by Michael Chui, a partner of the McKinsey Global Institute and a
+partner in McKinsey's Bay Area office; Bryce Hall, an associate partner in the Washington, DC, office; Alex Singla, a
+senior partner in the Chicago office; and Alex Sukharevsky, a senior partner in the Moscow office.
+They wish to thank Jacomo Corbo, David DeLallo, Liz Grennan, Heather Hanselman, and Kia Javanmardian for their
+contributions to this article.
+Copyright © 2021 McKinsey & Company. All rights reserved.
+11The state of AI in 2021
