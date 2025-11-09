@@ -4,11 +4,13 @@
 
 **SOURCE ATTRIBUTION:**
 
-**Primary Sources:**
+This document contains information directly extracted from **📊 McKinsey & Company's State of AI reports (2020-2025)**. All data points, statistics, findings, expert quotes, and insights are sourced from official McKinsey publications. Citations include report names, dates, and exhibit references where available.
+
+**Primary Source:**
 - 📊 **McKinsey & Company:** "State of AI" reports (2020-2025)
-  - All data points, quotes, findings, and insights are directly sourced from official McKinsey publications
-  - All expert commentaries are direct quotes from McKinsey partners and associates
-  - Citations include report names, dates, and exhibit references
+  - All quantitative data (adoption rates, EBIT impact, percentages) comes from McKinsey survey research
+  - All expert commentaries are direct quotes from McKinsey partners and associates as published in the reports
+  - All findings and insights are McKinsey's analysis of their survey data
 
 **Reports Analyzed:**
 - November 2025: "The state of AI in 2025: Agents, innovation, and transformation"
@@ -19,8 +21,13 @@
 - December 2021: "The state of AI in 2021"
 - November 2020: "The state of AI in 2020"
 
+**Source Markers Used:**
+- 📊 **McKinsey & Company** - Primary source for all data in this document
+- 🔍 **EXTERNAL ANALYSIS** - Interpretive commentary or analysis not from McKinsey's reports (marked when present)
+- 🔄 **CROSS-SOURCE** - Cross-source comparisons when multiple research sources are analyzed (not applicable - single source)
+
 **External Analysis:**
-- No external context, industry knowledge, or third-party analysis has been added unless explicitly marked with 🔍 EXTERNAL ANALYSIS
+Sections containing interpretation, methodological commentary, or analysis beyond what McKinsey explicitly published are clearly marked with **🔍 EXTERNAL ANALYSIS**. No external content has been added without explicit marking.
 
 **Framework Note:**
 This repository uses an extensible source attribution framework. Currently, McKinsey is the sole primary source. When additional research sources are added (e.g., Gartner, Forrester, IDC), they will be clearly listed here with their own visual markers, and cross-source comparisons will be marked with 🔄 CROSS-SOURCE. See `.claude/SOURCES.md` for complete source registry and `.claude/AGENTS.md` for citation guidelines.
@@ -29,10 +36,11 @@ This repository uses an extensible source attribution framework. Currently, McKi
 
 # McKinsey State of AI Reports Analysis
 
-## Key Highlights from November 5, 2025 Report
+## 📊 Key Highlights from November 5, 2025 Report
 
 ### 1. AI Adoption Reaches Maturity, But Scaling Remains Elusive
 
+📊 **McKinsey November 2025 findings:**
 - **88%** of organizations now regularly use AI in at least one business function (up from 78% in 2024)
 - **71%** use generative AI regularly
 - However, **nearly 2/3 of organizations have NOT begun scaling AI across the enterprise**
@@ -40,6 +48,7 @@ This repository uses an extensible source attribution framework. Currently, McKi
 
 ### 2. The Emergence of AI Agents
 
+📊 **McKinsey November 2025 findings:**
 - **62%** of organizations are experimenting with or piloting AI agents
 - **23%** are scaling AI agents somewhere in their enterprise
 - Most common use: IT and knowledge management functions
@@ -47,12 +56,15 @@ This repository uses an extensible source attribution framework. Currently, McKi
 
 ### 3. Limited Enterprise-Level Impact Despite Broad Use
 
+📊 **McKinsey November 2025 findings:**
 - Only **39%** report any EBIT impact from AI at enterprise level
 - Most of those report less than 5% of EBIT attributable to AI
 - **BUT** 64% say AI is enabling innovation
 - Majority report improvements in customer satisfaction (49%) and competitive differentiation (47%)
 
 ### 4. High Performers Stand Out with Transformational Ambitions
+
+📊 **McKinsey November 2025 findings:**
 
 AI high performers (6% of respondents with 5%+ EBIT from AI) distinguish themselves through:
 
@@ -64,6 +76,8 @@ AI high performers (6% of respondents with 5%+ EBIT from AI) distinguish themsel
 
 ### 5. AI's Mixed Impact on Workforce
 
+📊 **McKinsey November 2025 findings:**
+
 Organizations have differing expectations for workforce changes:
 
 - **32%** expect workforce decreases of 3%+ in next year
@@ -73,6 +87,8 @@ Organizations have differing expectations for workforce changes:
 - IT and product development expected to see headcount increases
 
 ### 6. Critical Success Factors Identified
+
+📊 **McKinsey November 2025 findings:**
 
 Top practices that distinguish high performers:
 
@@ -85,12 +101,13 @@ Top practices that distinguish high performers:
 
 ---
 
-## Evolution of McKinsey's Views on AI (2023-2025)
+## 📊 Evolution of McKinsey's Views on AI (2023-2025)
 
 ### 2023: The Breakout Year - Excitement and Experimentation
 
 **Theme: Discovery and Novelty**
 
+📊 **McKinsey August 2023 findings:**
 - Gen AI usage: **33%** of organizations using regularly
 - Overall AI adoption: **55%**
 - **Key Focus**: Exploration and experimentation
@@ -106,6 +123,7 @@ Top practices that distinguish high performers:
 
 **Theme: From Novelty to Business Tool**
 
+📊 **McKinsey May 2024 findings:**
 - Gen AI usage: **65%** (doubled from 2023!)
 - Overall AI adoption: **72%** (jumped from 55%)
 - **Key Focus**: Rapid deployment and initial value capture
@@ -122,6 +140,7 @@ Top practices that distinguish high performers:
 
 **Theme: Organizational Transformation Required**
 
+📊 **McKinsey March 2025 findings:**
 - Gen AI usage: **71%**
 - Overall AI adoption: **78%**
 - **Key Focus**: "Rewiring" - fundamental organizational change
@@ -138,6 +157,7 @@ Top practices that distinguish high performers:
 
 **Theme: Maturity vs. Reality Check**
 
+📊 **McKinsey November 2025 findings:**
 - Gen AI usage: **71%** (plateauing)
 - Overall AI adoption: **88%**
 - **Key Focus**: AI agents, transformation, and the "scaling gap"
@@ -149,15 +169,17 @@ Top practices that distinguish high performers:
 
 ---
 
-## Major Theme Shifts (2024-2025 Focus)
+## 📊 Major Theme Shifts (2024-2025 Focus)
+
+*Based on comparative analysis of McKinsey's 2024-2025 reports*
 
 ### 1. From Technology Adoption → Organizational Transformation
 
-**2024**: Focus on deploying gen AI tools
+📊 **2024**: Focus on deploying gen AI tools
 - Questions: "How do we use gen AI?" "Which use cases?"
 - 65% adoption, rapid experimentation
 
-**2025**: Focus on fundamental business change
+📊 **2025**: Focus on fundamental business change
 - Questions: "How do we transform our business with AI?" "How do we redesign workflows?"
 - High performers pursue transformative change (not incremental)
 - Workflow redesign identified as THE key differentiator
@@ -166,11 +188,11 @@ Top practices that distinguish high performers:
 
 ### 2. From Efficiency Goals → Innovation + Growth
 
-**2024**:
+📊 **2024**:
 - Primary objective: Cost reduction
 - Most organizations pursuing efficiency gains
 
-**2025**:
+📊 **2025**:
 - **High performers**: 80% set innovation or growth objectives (alongside efficiency)
 - Companies using AI for growth/innovation more likely to report qualitative benefits
 - Clear shift: "AI as cost tool" → "AI as growth engine"
@@ -179,11 +201,11 @@ Top practices that distinguish high performers:
 
 ### 3. From Individual Tools → AI Agents
 
-**2024**:
+📊 **2024**:
 - Focus on gen AI capabilities (text, images, code generation)
 - Off-the-shelf vs customized models debate
 
-**2025**:
+📊 **2025**:
 - **New frontier**: AI agents - autonomous systems that plan and execute multi-step workflows
 - 62% experimenting with agents
 - Recognition that agents require "hard work to do it well"
@@ -193,12 +215,12 @@ Top practices that distinguish high performers:
 
 ### 4. From Broad Experimentation → The Scaling Gap
 
-**2024**:
+📊 **2024**:
 - Rapid adoption surge (55% → 72%)
 - Excitement about widespread deployment
 - Value emerging at business unit level
 
-**2025**:
+📊 **2025**:
 - **Reality check**: 2/3 of organizations NOT scaling enterprise-wide
 - Only 32% in scaling phase
 - Recognition: "Most have not yet embedded AI deeply enough to realize material enterprise-level benefits"
@@ -208,11 +230,11 @@ Top practices that distinguish high performers:
 
 ### 5. From Risk Awareness → Risk Mitigation
 
-**2023**: 56% saw inaccuracy as relevant, only 32% mitigating
+📊 **2023**: 56% saw inaccuracy as relevant, only 32% mitigating
 
-**2024**: 63% saw inaccuracy as relevant, 38% mitigating (improvement)
+📊 **2024**: 63% saw inaccuracy as relevant, 38% mitigating (improvement)
 
-**2025**:
+📊 **2025**:
 - Organizations mitigating **average of 4 risks** (vs 2 in 2022)
 - 51% experienced at least one negative consequence
 - Inaccuracy remains top risk (30% experienced consequences)
@@ -222,11 +244,11 @@ Top practices that distinguish high performers:
 
 ### 6. From Technology Leadership → C-Suite Ownership
 
-**2024 (March Report)**:
+📊 **2024 (March Report)**:
 - CEO oversight of AI governance most correlated with EBIT impact
 - 28% report CEO responsible for AI governance
 
-**2025**:
+📊 **2025**:
 - High performers 3x more likely to have senior leaders demonstrating "strong ownership and commitment"
 - Leadership engagement including "role modeling use of gen AI"
 - **Recognition**: "This is CEO and top team work, not IT department work"
@@ -235,11 +257,11 @@ Top practices that distinguish high performers:
 
 ### 7. From Investment Questions → ROI Requirements
 
-**2024**:
+📊 **2024**:
 - Organizations asking "How much should we invest?"
 - Exploring different approaches (takers, shapers, makers)
 
-**2025**:
+📊 **2025**:
 - High performers investing heavily (>20% of digital budgets)
 - But organizations demanding results
 - Focus on: KPIs, tracking value, measuring adoption
@@ -247,27 +269,33 @@ Top practices that distinguish high performers:
 
 ---
 
-## Broader View: The Complete Journey (2020-2025)
+## 📊 Broader View: The Complete Journey (2020-2025)
+
+*Based on McKinsey's State of AI reports spanning 2020-2025*
 
 ### The Pre-Gen AI Era (2020-2022)
+📊 **McKinsey 2020-2022 findings:**
 - AI adoption plateaued around **50%**
 - Focus: Traditional AI/ML capabilities
 - Limited to specific functions
 - Slow, steady progress
 
 ### The Gen AI Breakthrough (2023)
+📊 **McKinsey August 2023 findings:**
 - ChatGPT launches (Nov 2022)
 - By April 2023: **33%** using gen AI
 - Massive excitement, limited governance
 - "Generative AI's breakout year"
 
 ### The Rapid Adoption Phase (2024)
+📊 **McKinsey 2024 findings:**
 - Gen AI usage doubles to **65%**
 - Overall AI adoption jumps to **72%** (breaking the plateau)
 - Value starts emerging at business unit level
 - Organizations begin "rewiring"
 
 ### The Maturity and Reality Check (2025)
+📊 **McKinsey November 2025 findings:**
 - Adoption continues to **88%** overall, **71%** gen AI
 - **But**: Scaling remains elusive
 - **New focus**: Transformation, not just adoption
@@ -276,9 +304,11 @@ Top practices that distinguish high performers:
 
 ---
 
-## McKinsey's Evolving Perspective: Key Insights
+## 📊 McKinsey's Evolving Perspective: Key Insights
 
-### 2023 Commentary: Alex Singla on the Maturation of Conversation (August 2023 Report)
+*Direct quotes from McKinsey partners and associates as published in official reports*
+
+### 📊 2023 Commentary: Alex Singla on the Maturation of Conversation (August 2023 Report)
 
 **Full Quote:**
 > "It's amazing how quickly the conversation around generative AI has evolved. Just a few months ago, the conversation in the C-suite was pretty rudimentary, focused on trying to understand what it was and seeing what was hype versus what was reality. Now in just about six months, business leaders are having much more sophisticated conversations."
@@ -305,11 +335,11 @@ Taking that next step, where generative AI can go from experiment to business en
 
 **These are complex issues, but they are the key to unlocking the really significant pools of value out there.**
 
-**Why This Matters**: This represents the inflection point in 2023 where gen AI moved from "science fiction" to "business imperative" in just six months. The speed of this transition was unprecedented.
+🔍 **EXTERNAL ANALYSIS - Interpretation:** This represents the inflection point in 2023 where gen AI moved from "science fiction" to "business imperative" in just six months. The speed of this transition was unprecedented.
 
 ---
 
-### 2024 Commentary: Alexander Sukharevsky on C-Suite Leadership (March 2025 Report)
+### 📊 2024 Commentary: Alexander Sukharevsky on C-Suite Leadership (March 2025 Report)
 
 **Full Quote:**
 > "The more we see organizations using AI, the more we recognize that it takes a top-down process to really move the needle. Effective AI implementation starts with a fully committed C-suite and, ideally, an engaged board."
@@ -328,11 +358,11 @@ There are several reasons for this:
 
 **Key Data Point**: The survey analysis showed that CEO oversight of AI governance is one element MOST correlated with higher EBIT impact from gen AI use—particularly true at larger companies where CEO oversight has the biggest effect.
 
-**Why This Matters**: This marks a fundamental shift from viewing AI as a technology initiative to recognizing it as a business transformation that requires the same level of executive commitment as any major strategic change.
+🔍 **EXTERNAL ANALYSIS - Interpretation:** This marks a fundamental shift from viewing AI as a technology initiative to recognizing it as a business transformation that requires the same level of executive commitment as any major strategic change.
 
 ---
 
-### 2024 Commentary: Alex Singla on Thinking Big (March 2025 Report)
+### 📊 2024 Commentary: Alex Singla on Thinking Big (March 2025 Report)
 
 **Full Quote:**
 > "We've learned a lot about generative AI over the past two years. But perhaps the most important lesson is this: It pays to think big."
@@ -360,11 +390,11 @@ This allows further functionality to be deployed faster and more cheaply than if
 
 Transformative thinking also forces the CEO and top team to be aligned—something that use case thinking does not. This is critical because successful transformations require siloed parts of the enterprise to come together in a single orchestrated effort—and that can typically only happen when the CEO and other top leaders are involved.
 
-**Why This Matters**: This represents a complete reversal of the traditional IT approach of starting small, proving value, then scaling. McKinsey is arguing that in gen AI, thinking small actually creates technical debt and limits future potential.
+🔍 **EXTERNAL ANALYSIS - Interpretation:** This represents a complete reversal of the traditional IT approach of starting small, proving value, then scaling. McKinsey is arguing that in gen AI, thinking small actually creates technical debt and limits future potential.
 
 ---
 
-### 2025 Commentary: Tara Balakrishnan on Ambition as Differentiator (November 2025 Report)
+### 📊 2025 Commentary: Tara Balakrishnan on Ambition as Differentiator (November 2025 Report)
 
 **Full Quote:**
 > "What stands out most about the high performers is their level of ambition. Their AI agendas go beyond driving incremental efficiency gains: High performers are setting out to fundamentally reimagine their businesses."
@@ -396,11 +426,11 @@ In our experience, many of the organizations that use AI to inspire growth and i
 
 **Key Data Point**: High performers are 3.6x more likely to pursue transformative change vs. incremental change (50% vs 14%)
 
-**Why This Matters**: This explains why the high performers identified in the survey (only 6% of organizations) see material EBIT impact. Ambition itself is a success factor—it's not just about execution.
+🔍 **EXTERNAL ANALYSIS - Interpretation:** This explains why the high performers identified in the survey (only 6% of organizations) see material EBIT impact. Ambition itself is a success factor—it's not just about execution.
 
 ---
 
-### 2025 Commentary: Alexander Sukharevsky on Innovation Over Efficiency (November 2025 Report)
+### 📊 2025 Commentary: Alexander Sukharevsky on Innovation Over Efficiency (November 2025 Report)
 
 **Full Quote:**
 > "Approaching AI solely through the lens of efficiency, our survey suggests, is not enough. Achieving measurable results requires leaders to pursue a bold agenda, driven by innovation and transformation."
@@ -436,11 +466,11 @@ The experience of the highest-performing companies suggests a path forward. Thes
 - High performers pursue innovation despite facing MORE challenges and risks
 - They're more likely to experience every negative consequence tested—yet still outperform
 
-**Why This Matters**: This represents McKinsey's most direct challenge to the prevailing "cost reduction" mindset around AI. They're arguing that the winners will be those who use AI to grow and innovate, not just those who use it to cut costs.
+🔍 **EXTERNAL ANALYSIS - Interpretation:** This represents McKinsey's most direct challenge to the prevailing "cost reduction" mindset around AI. They're arguing that the winners will be those who use AI to grow and innovate, not just those who use it to cut costs.
 
 ---
 
-### 2025 Commentary: Bryce Hall on Human-AI Collaboration (November 2025 Report)
+### 📊 2025 Commentary: Bryce Hall on Human-AI Collaboration (November 2025 Report)
 
 **Full Quote:**
 > "Particularly in the context of massive investments in AI and lofty valuations of many AI companies, it makes sense that executives are taking a hard look at where AI is actually creating value, and how AI leaders are successfully capturing value from their investments."
@@ -469,11 +499,11 @@ Interestingly, the ten leading management practices highlighted by this year's s
 
 While each year we test new practices, one evergreen principle holds true: **Companies that effectively deliver across six primary elements (strategy, talent, operating model, technology, data, and adoption and scaling) are the ones reporting significant value creation from their AI investments.**
 
-**Why This Matters**: This reframes AI success from "technology deployment" to "human-AI collaboration design." The winners are those who figure out the optimal division of labor between humans and machines.
+🔍 **EXTERNAL ANALYSIS - Interpretation:** This reframes AI success from "technology deployment" to "human-AI collaboration design." The winners are those who figure out the optimal division of labor between humans and machines.
 
 ---
 
-### 2025 Commentary: Michael Chui on AI Agents (November 2025 Report)
+### 📊 2025 Commentary: Michael Chui on AI Agents (November 2025 Report)
 
 **Full Quote:**
 > "AI agents have been the subject of intense buzz and excitement. Already, about a quarter of our survey respondents report that they have started scaling at least one agentic AI system, but usually only in one or two business functions."
@@ -490,11 +520,11 @@ For those companies that respondents say have started to use agents in any parti
 
 And as we recently documented in another article about the lessons we've learned from a year of building agentic AI tools: **When it comes to agents, it takes hard work to do it well.**
 
-**Why This Matters**: Even McKinsey's senior fellow on AI is providing a reality check on agents. The message: agents represent the future, but we're much earlier than the hype suggests. This tempers the excitement with practical realism.
+🔍 **EXTERNAL ANALYSIS - Interpretation:** Even McKinsey's senior fellow on AI is providing a reality check on agents. The message: agents represent the future, but we're much earlier than the hype suggests. This tempers the excitement with practical realism.
 
 ---
 
-### 2025 Commentary: Lareina Yee on Workforce Impact (November 2025 Report)
+### 📊 2025 Commentary: Lareina Yee on Workforce Impact (November 2025 Report)
 
 **Full Quote:**
 > "As many companies are still in pilot and early production phases of AI use, it is not yet clear what impact AI will have on the number of jobs and nature of work. Still, even in these early days of adoption, we are seeing changes in the skills demanded for a range of jobs."
@@ -513,11 +543,13 @@ In terms of how AI will affect head count, about a third of respondents say they
 
 Some of these jobs will become **more critical as AI adoption increases**. AI success, for example, requires data readiness and MLOps. We see larger companies in particular hiring for those skills; they are **twice as likely to hire roles that integrate, model, and industrialize data**.
 
-**Why This Matters**: This challenges the "AI will eliminate jobs" narrative with nuance. Instead of mass elimination, we're seeing role transformation and the emergence of new critical functions. The impact is more complex than simple displacement.
+🔍 **EXTERNAL ANALYSIS - Interpretation:** This challenges the "AI will eliminate jobs" narrative with nuance. Instead of mass elimination, we're seeing role transformation and the emergence of new critical functions. The impact is more complex than simple displacement.
 
 ---
 
-## The Bottom Line: What Changed Post-2024
+## 📊 The Bottom Line: What Changed Post-2024
+
+*Based on McKinsey's 2024-2025 comparative findings*
 
 ### What Stayed the Same:
 - Gen AI adoption rates (plateaued at ~70%)
@@ -544,14 +576,18 @@ Some of these jobs will become **more critical as AI adoption increases**. AI su
 
 ---
 
-## McKinsey's Current Position (November 2025)
+## 📊 McKinsey's Current Position (November 2025)
 
 **The Sobering Assessment:**
+
+📊 **From McKinsey's November 2025 report:**
 - "Most organizations are still navigating the transition from experimentation to scaled deployment"
 - "While AI tools are now commonplace, most organizations have not yet embedded them deeply enough into their workflows and processes to realize material enterprise-level benefits"
 - "The transition from pilots to scaled impact remaining a work in progress at most organizations"
 
 **The Path Forward:**
+
+📊 **McKinsey's recommended practices:**
 - Think transformatively, not incrementally
 - Redesign workflows fundamentally
 - Pursue innovation and growth, not just efficiency
@@ -561,13 +597,15 @@ Some of these jobs will become **more critical as AI adoption increases**. AI su
 - Build organizational capabilities, not just deploy technology
 
 **The Ultimate Message:**
+
+📊 **From McKinsey's November 2025 report:**
 > "As AI tools, including agents, improve and companies' capabilities mature, the opportunity to embed AI more fully into the enterprise will offer organizations new ways to capture value and create competitive advantage."
 
-The journey from 2023's "breakout year" to 2025's "agents, innovation, and transformation" reflects McKinsey's view evolving from technological excitement to organizational realism - recognizing that AI's promise remains ahead, but achieving it requires fundamental business transformation, not just technology adoption.
+📊 **Synthesis:** The journey from 2023's "breakout year" to 2025's "agents, innovation, and transformation" reflects McKinsey's view evolving from technological excitement to organizational realism - recognizing that AI's promise remains ahead, but achieving it requires fundamental business transformation, not just technology adoption.
 
 ---
 
-## Summary: Evolution of McKinsey Expert Perspectives
+## 📊 Summary: Evolution of McKinsey Expert Perspectives
 
 | Expert | Role | 2023 Message | 2024 Message | 2025 Message |
 |--------|------|--------------|--------------|--------------|
