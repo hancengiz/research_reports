@@ -4,7 +4,49 @@
 
 ## 🚨 CRITICAL: Source Attribution Requirements for AI Agents
 
-### Overview: Why Attribution Matters
+### Visual Styling Standards
+
+When creating analysis documents, use these visual markers consistently:
+
+**1. Gray Callout Boxes - External Analysis/LLM Interpretations:**
+```markdown
+> **This information is from LLM, external sources**
+>
+> [Your analysis, interpretations, code examples, career advice, etc.]
+```
+
+**Use gray boxes for:**
+- LLM interpretations of report findings
+- Technical translations (e.g., "what this means for developers")
+- Career strategy and recommendations
+- Code examples and design patterns
+- Hypothetical scenarios
+- Industry context not from original sources
+- Skills recommendations
+- Implementation guidance
+
+**2. Tan/Beige Callout Boxes - Direct Report Quotes:**
+```markdown
+> **📊 From [Source Name] Report ([Date]):**
+>
+> "[Direct quote from the report]"
+```
+
+**Use tan/beige boxes for:**
+- Direct quotes from research reports
+- Verbatim findings from original sources
+- Key statistics that need highlighting
+- Expert statements from report authors
+
+**3. Normal Text (White Background) - Report Data:**
+- Report findings and data points with 📊 markers
+- Statistics with citations
+- Survey results
+- Standard presentation of source material
+
+---
+
+## Overview: Why Attribution Matters
 
 This repository analyzes industry research reports on AI adoption and transformation. Currently, it focuses primarily on McKinsey & Company's State of AI reports spanning 2020-2025, with the framework designed to accommodate additional research sources in the future (such as Gartner, Forrester, IDC, or other industry analysts).
 
